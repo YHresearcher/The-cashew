@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-green: #3D4F3F;
+  --color-brand-accent: #C5A059;
+  --color-bg-base: #FFFFFF;
+  --color-text-main: #1C1917;
+  --color-text-muted: #78716C;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-text-main antialiased;
+  }
+  
+  h1, h2, h3, h4, .serif {
+    @apply font-serif font-light tracking-tight;
+  }
+}
+
+.minimal-border {
+  @apply border border-stone-100;
+}
+
+.text-reveal {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
