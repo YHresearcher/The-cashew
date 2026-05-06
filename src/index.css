@@ -4,27 +4,35 @@
   --font-serif: "Cormorant Garamond", serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   
-  --color-brand-green: #3D4F3F;
-  --color-brand-accent: #C5A059;
-  --color-bg-base: #FFFFFF;
-  --color-text-main: #1C1917;
-  --color-text-muted: #78716C;
+  --color-primary: #163b18;
+  --color-primary-container: #2d522d;
+  --color-secondary: #545e76;
+  --color-tertiary: #442f00;
+  --color-tertiary-fixed: #ffdea5;
+  
+  --color-surface: #FFFFFF;
+  --color-surface-container-low: #F7F8F7;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #424940;
+  
+  --shadow-ambient: 0 10px 40px -10px rgba(25, 28, 29, 0.04);
 }
 
 @layer base {
   body {
-    @apply font-sans bg-white text-text-main antialiased;
+    @apply font-sans bg-surface text-on-surface antialiased;
   }
   
-  h1, h2, h3, h4, .serif {
+  h1, h2, h3, h4, .font-serif {
     @apply font-serif font-light tracking-tight;
   }
 }
 
-.minimal-border {
-  @apply border border-stone-100;
+.glass-nav {
+  @apply bg-surface/80 backdrop-blur-[20px];
 }
 
-.text-reveal {
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+.btn-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
 }
